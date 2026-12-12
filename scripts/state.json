@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-11",
+ "fetched": "2026-12-12",
  "good": {
-  "repos": "2026-12-11"
+  "repos": "2026-12-12"
  },
  "sources": {
   "repos": {
-   "public_repos": 5,
+   "public_repos": 6,
    "stars": 0,
-   "downloads": 0,
+   "downloads": 130,
    "repos": {
     "github-bishwajeet/github-bishwajeet": {
      "stars": 0,
@@ -37,6 +37,13 @@
      "description": "A todo list module for the quill toolbar",
      "language": "JavaScript"
     },
+    "github-bishwajeet/rigcode": {
+     "stars": 0,
+     "downloads": 130,
+     "tag": "v0.6.4",
+     "description": "Rig: a local-first desktop app for running coding agents (Claude Code, Codex, Gemini, Cursor) in parallel threads",
+     "language": "TypeScript"
+    },
     "github-bishwajeet/scenarix-optimize-assignment": {
      "stars": 0,
      "downloads": 0,
@@ -45,13 +52,14 @@
      "language": "TypeScript"
     }
    },
-   "oss_created": 5,
+   "oss_created": 6,
    "oss_contributed": 3,
    "oss_created_repos": [
     "github-bishwajeet/chattle",
     "github-bishwajeet/kemuri",
     "github-bishwajeet/pepe",
     "github-bishwajeet/quill-todo-list-toolbar",
+    "github-bishwajeet/rigcode",
     "github-bishwajeet/scenarix-optimize-assignment"
    ],
    "oss_contributed_repos": [
