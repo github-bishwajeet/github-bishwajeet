@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "good": {
-  "repos": "2026-12-17"
+  "repos": "2026-12-18"
  },
  "sources": {
   "repos": {
    "public_repos": 7,
-   "stars": 0,
-   "downloads": 502,
+   "stars": 5,
+   "downloads": 731,
    "repos": {
     "github-bishwajeet/github-bishwajeet": {
      "stars": 0,
@@ -45,9 +45,9 @@
      "language": "JavaScript"
     },
     "github-bishwajeet/rigcode": {
-     "stars": 0,
-     "downloads": 502,
-     "tag": "v0.6.59",
+     "stars": 5,
+     "downloads": 731,
+     "tag": "v0.6.77",
      "description": "Rig: a local-first desktop app for running coding agents (Claude Code, Codex, Gemini, Cursor) in parallel threads",
      "language": "TypeScript"
     },
@@ -60,7 +60,7 @@
     }
    },
    "oss_created": 7,
-   "oss_contributed": 3,
+   "oss_contributed": 2,
    "oss_created_repos": [
     "github-bishwajeet/chattle",
     "github-bishwajeet/homebrew-rig",
@@ -72,8 +72,7 @@
    ],
    "oss_contributed_repos": [
     "jamesratcliffe/ls-retail-guzzle",
-    "syedMSohaib/jitsi-meet-laravel",
-    "uiverse-io/galaxy"
+    "syedMSohaib/jitsi-meet-laravel"
    ]
   }
  },
