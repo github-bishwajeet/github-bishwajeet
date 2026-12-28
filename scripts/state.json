@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-26",
+ "fetched": "2026-12-28",
  "good": {
-  "repos": "2026-12-26"
+  "repos": "2026-12-28"
  },
  "sources": {
   "repos": {
    "public_repos": 7,
    "stars": 5,
-   "downloads": 1036,
+   "downloads": 1052,
    "repos": {
     "github-bishwajeet/github-bishwajeet": {
      "stars": 0,
@@ -46,8 +46,8 @@
     },
     "github-bishwajeet/rigcode": {
      "stars": 5,
-     "downloads": 1036,
-     "tag": "v0.6.93",
+     "downloads": 1052,
+     "tag": "v0.6.94",
      "description": "Rig: a local-first desktop app for running coding agents (Claude Code, Codex, Gemini, Cursor) in parallel threads",
      "language": "TypeScript"
     },
