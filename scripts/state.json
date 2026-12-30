@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-30",
  "good": {
-  "repos": "2026-12-29"
+  "repos": "2026-12-30"
  },
  "sources": {
   "repos": {
-   "public_repos": 7,
+   "public_repos": 8,
    "stars": 5,
-   "downloads": 1314,
+   "downloads": 1405,
    "repos": {
     "github-bishwajeet/github-bishwajeet": {
      "stars": 0,
@@ -30,6 +30,13 @@
      "description": "A web tool to analyse stock max profit / minimise loss",
      "language": "Vue"
     },
+    "github-bishwajeet/parallel-space-releases": {
+     "stars": 0,
+     "downloads": 43,
+     "tag": "v1.0.14",
+     "description": "Install Parallel Space for Android",
+     "language": "HTML"
+    },
     "github-bishwajeet/pepe": {
      "stars": 0,
      "downloads": 0,
@@ -46,8 +53,8 @@
     },
     "github-bishwajeet/rigcode": {
      "stars": 5,
-     "downloads": 1314,
-     "tag": "v0.6.95",
+     "downloads": 1362,
+     "tag": "v0.6.99",
      "description": "Rig: a local-first desktop app for running coding agents (Claude Code, Codex, Gemini, Cursor) in parallel threads",
      "language": "TypeScript"
     },
@@ -59,12 +66,13 @@
      "language": "TypeScript"
     }
    },
-   "oss_created": 7,
+   "oss_created": 8,
    "oss_contributed": 2,
    "oss_created_repos": [
     "github-bishwajeet/chattle",
     "github-bishwajeet/homebrew-rig",
     "github-bishwajeet/kemuri",
+    "github-bishwajeet/parallel-space-releases",
     "github-bishwajeet/pepe",
     "github-bishwajeet/quill-todo-list-toolbar",
     "github-bishwajeet/rigcode",
