@@ -1,13 +1,13 @@
 {
- "fetched": "2026-12-30",
+ "fetched": "2026-12-31",
  "good": {
-  "repos": "2026-12-30"
+  "repos": "2026-12-31"
  },
  "sources": {
   "repos": {
    "public_repos": 8,
    "stars": 5,
-   "downloads": 1405,
+   "downloads": 1559,
    "repos": {
     "github-bishwajeet/github-bishwajeet": {
      "stars": 0,
@@ -32,8 +32,8 @@
     },
     "github-bishwajeet/parallel-space-releases": {
      "stars": 0,
-     "downloads": 43,
-     "tag": "v1.0.14",
+     "downloads": 75,
+     "tag": "v1.0.23",
      "description": "Install Parallel Space for Android",
      "language": "HTML"
     },
@@ -53,8 +53,8 @@
     },
     "github-bishwajeet/rigcode": {
      "stars": 5,
-     "downloads": 1362,
-     "tag": "v0.6.99",
+     "downloads": 1484,
+     "tag": "v1.3.3",
      "description": "Rig: a local-first desktop app for running coding agents (Claude Code, Codex, Gemini, Cursor) in parallel threads",
      "language": "TypeScript"
     },
