@@ -30,11 +30,11 @@
      "description": "A web tool to analyse stock max profit / minimise loss",
      "language": "Vue"
     },
-    "github-bishwajeet/parallel-space-releases": {
+    "github-bishwajeet/clonedeck-releases": {
      "stars": 0,
      "downloads": 75,
      "tag": "v1.0.23",
-     "description": "Install Parallel Space for Android",
+     "description": "Install CloneDeck for Android",
      "language": "HTML"
     },
     "github-bishwajeet/pepe": {
@@ -72,7 +72,7 @@
     "github-bishwajeet/chattle",
     "github-bishwajeet/homebrew-rig",
     "github-bishwajeet/kemuri",
-    "github-bishwajeet/parallel-space-releases",
+    "github-bishwajeet/clonedeck-releases",
     "github-bishwajeet/pepe",
     "github-bishwajeet/quill-todo-list-toolbar",
     "github-bishwajeet/rigcode",
