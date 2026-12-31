@@ -7,8 +7,15 @@
   "repos": {
    "public_repos": 8,
    "stars": 5,
-   "downloads": 1559,
+   "downloads": 1546,
    "repos": {
+    "github-bishwajeet/clonedeck-releases": {
+     "stars": 0,
+     "downloads": 56,
+     "tag": "v1.0.24",
+     "description": "Install CloneDeck for Android",
+     "language": "HTML"
+    },
     "github-bishwajeet/github-bishwajeet": {
      "stars": 0,
      "downloads": 0,
@@ -30,13 +37,6 @@
      "description": "A web tool to analyse stock max profit / minimise loss",
      "language": "Vue"
     },
-    "github-bishwajeet/clonedeck-releases": {
-     "stars": 0,
-     "downloads": 75,
-     "tag": "v1.0.23",
-     "description": "Install CloneDeck for Android",
-     "language": "HTML"
-    },
     "github-bishwajeet/pepe": {
      "stars": 0,
      "downloads": 0,
@@ -53,8 +53,8 @@
     },
     "github-bishwajeet/rigcode": {
      "stars": 5,
-     "downloads": 1484,
-     "tag": "v1.3.3",
+     "downloads": 1490,
+     "tag": "v1.6.0",
      "description": "Rig: a local-first desktop app for running coding agents (Claude Code, Codex, Gemini, Cursor) in parallel threads",
      "language": "TypeScript"
     },
@@ -70,9 +70,9 @@
    "oss_contributed": 2,
    "oss_created_repos": [
     "github-bishwajeet/chattle",
+    "github-bishwajeet/clonedeck-releases",
     "github-bishwajeet/homebrew-rig",
     "github-bishwajeet/kemuri",
-    "github-bishwajeet/clonedeck-releases",
     "github-bishwajeet/pepe",
     "github-bishwajeet/quill-todo-list-toolbar",
     "github-bishwajeet/rigcode",

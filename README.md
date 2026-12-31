@@ -8,19 +8,19 @@
 <a href="https://www.crio.do/learn/portfolio/bishwajeetk003/"><picture><img src="assets/badge-crio.20261231nameblue-light.svg" height="44" alt="Crio"></picture></a>
 </p>
 
-<picture><source media="(max-width: 600px)" srcset="assets/github.20261231nameblue-phone-light.svg"><img src="assets/github.20261231nameblue-light.svg" width="100%" alt="On GitHub across github-bishwajeet + jeet-scenarix-ai: 3,110 contributions in the last year, a 5-day current streak, since 27 Dec, longest streak 26 days, 10,675 contributions since 2018, 8 public repos, 8 OSS repos created, 2 OSS repos contributed."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/github.20261231nameblue-phone-light.svg"><img src="assets/github.20261231nameblue-light.svg" width="100%" alt="On GitHub across github-bishwajeet + jeet-scenarix-ai: 3,144 contributions in the last year, a 5-day current streak, since 27 Dec, longest streak 26 days, 10,709 contributions since 2018, 8 public repos, 8 OSS repos created, 2 OSS repos contributed."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/graph-6m.20261231nameblue-phone-light.svg"><img src="assets/graph-6m.20261231nameblue-light.svg" width="100%" alt="1,868 contributions in the last 6 months"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/graph-6m.20261231nameblue-phone-light.svg"><img src="assets/graph-6m.20261231nameblue-light.svg" width="100%" alt="1,902 contributions in the last 6 months"></picture>
 
-<details><summary>Last 12 months: 3,110 contributions</summary>
+<details><summary>Last 12 months: 3,144 contributions</summary>
 
-<picture><source media="(max-width: 600px)" srcset="assets/graph-12m.20261231nameblue-phone-light.svg"><img src="assets/graph-12m.20261231nameblue-light.svg" width="100%" alt="3,110 contributions in the last 12 months"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/graph-12m.20261231nameblue-phone-light.svg"><img src="assets/graph-12m.20261231nameblue-light.svg" width="100%" alt="3,144 contributions in the last 12 months"></picture>
 
 </details>
 
-<details><summary>2026: 3,087 contributions</summary>
+<details><summary>2026: 3,121 contributions</summary>
 
-<picture><source media="(max-width: 600px)" srcset="assets/graph-2026.20261231nameblue-phone-light.svg"><img src="assets/graph-2026.20261231nameblue-light.svg" width="100%" alt="3,087 contributions in 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/graph-2026.20261231nameblue-phone-light.svg"><img src="assets/graph-2026.20261231nameblue-light.svg" width="100%" alt="3,121 contributions in 2026"></picture>
 
 </details>
 
